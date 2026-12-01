@@ -37,6 +37,7 @@
 #include "utils/qlibload.h"
 
 #include "GPULogging.h"
+#include <mutex>
 
 using namespace GPUCA_NAMESPACE::gpu;
 
